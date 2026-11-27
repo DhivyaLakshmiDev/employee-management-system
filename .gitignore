@@ -1,0 +1,19 @@
+
+# Protect MySQL credentials
+backend/src/main/resources/application.properties
+
+# Java
+backend/target/
+*.class
+
+# React
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment files
+.env
+.env.*
